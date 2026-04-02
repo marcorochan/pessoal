@@ -1,0 +1,70 @@
+@font-face {
+    font-family: 'Ultra-Regular';
+    src: local('Ultra-Regular'), url('Fonts/Ultra-Regular.ttf');
+}
+
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+    background-color: white;
+    width: 100%;
+    box-sizing: border-box; 
+
+}
+
+header h1 {
+    font-family: Ultra-Regular;
+    font-weight: 800;
+    font-size: 40px;
+    color:black;
+    text-transform: uppercase;
+    margin: 0;
+}
+
+header p {
+    font-family: EricOne-Regular;
+    font-weight: 800;
+    font-size: 35px;
+    text-transform: uppercase;
+    margin: 0;
+
+}
+
+section {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+    width: 100%;
+    box-sizing: border-box; 
+}
+
+nav a {
+  text-decoration: none;
+  color: white;
+  margin-left: 30px;
+  font-size: 14px;
+}
+
+
+body {
+  background-image: url('Images/anita-austvika-RfSMtI-KeMo-unsplash.jpg');
+  background-size: cover;      
+  background-position: center; 
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  margin: 0;
+  padding: 0;
+}
+
+section {
+     font-family: Ultra-Regular;
+    font-weight: 800;
+    font-size: 10px;
+    color:rgb(255, 255, 255);
+    text-transform: uppercase;
+    margin: 0;   
+}
